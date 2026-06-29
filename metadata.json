@@ -1,0 +1,6 @@
+{
+  "name": "Aryann Portfolio",
+  "description": "A premium digital portfolio and interactive 3D photography gallery for Aryann.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
